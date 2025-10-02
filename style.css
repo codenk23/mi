@@ -1,0 +1,30 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+#drop-area {
+  transition: 0.3s;
+}
+
+#drop-area.drag-over {
+  background: linear-gradient(to right, #a78bfa, #818cf8);
+  border-color: #7c3aed !important;
+}
+
+button {
+  transition: 0.3s;
+}
+
+button:hover:enabled {
+  transform: scale(1.05);
+}
+
+img {
+  object-fit: cover;
+}
+
+@media (max-width: 640px) {
+  #root {
+    padding: 10px;
+  }
+}
